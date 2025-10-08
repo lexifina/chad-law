@@ -17,8 +17,10 @@ En conséquence, Nous, Peuple tchadien :
 - affirmons que l'intégrité, la probité, la transparence, l'impartialité et la redevabilité sont des valeurs républicaines et éthiques propres à moraliser la vie publique ;
 - réaffirmons notre attachement aux principes des droits de l'Homme tels que définis par la Charte des Nations unies de 1945, la Déclaration Universelle des Droits de l'Homme de 1948 et la Charte africaine des droits de l'Homme et des Peuples de 1981 ;
 - proclamons solennellement notre droit et notre devoir de résister et de désobéir à tout individu ou groupe d'individus, à tout corps d'Etat qui prendrait le pouvoir par la force ou l'exercerait en violation de la présente Constitution ;
-- affirmons notre opposition totale à tout régime dont la politique se fonderait sur l'arbitraire, la dictature, l'injustice, la corruption, la concussion, le népotisme, le clanisme, le tribalisme, le communautarisme, le confessionnalisme et la confiscation du pouvoir ;
+- affirmons notre opposition totale à tout régime dont la politique se fonderait sur l'arbitraire, la dictature, l'injustice, la concussion, le népotisme, le clanisme, le tribalisme, le communautarisme, le confessionnalisme et la confiscation du pouvoir ;
+- proclamons solennellement notre engagement à combattre la corruption sous toutes ses formes pour renforcer notre gouvernance politique et économique ;
 - affirmons notre volonté de coopérer dans la paix et l'amitié avec tous les peuples partageant nos idéaux de liberté, de justice et de solidarité, sur la base des principes d'égalité, d'intérêts réciproques, du respect mutuel et de la souveraineté nationale, de l'intégrité territoriale et de la non-ingérence ;
+- affirmons solennellement notre souveraineté pleine et entière et notre volonté inébranlable à décider librement de notre avenir, du choix de nos institutions et de nos options stratégiques de développement sans ingérence étrangère ;
 - proclamons notre attachement à la cause de l'unité africaine et notre engagement à tout mettre en œuvre pour réaliser l'intégration sous-régionale et régionale ;
 - adoptons solennellement la présente Constitution comme loi suprême de l'Etat.
 Le présent préambule fait partie intégrante de la Constitution.
