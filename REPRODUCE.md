@@ -74,3 +74,13 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
+
+## Later additions (2026-11-27 onwards)
+
+The two codes were moved into `codes/` by a pure rename commit (no text changed).
+
+Not used: journalofficiel.td, sgg-tchad.org (domain no longer serves the site; the Wayback Machine holds no legal texts from it), the Assemblée nationale (no site answers), the Conseil constitutionnel (its site has news only). Appointment decrees are left out. The Hugging Face dataset `endomorphosis/ipfs_chad_laws` was read only as a list of addresses: its official addresses are on journalofficiel.td (blocked) or are FAOLEX records already listed.
+
+Held by hand: the Constitution of 4 May 2018 (presidence.td and FAOLEX) and the 1996 Constitution (FAOLEX, English) are earlier versions of `constitution/`, which this append-only history cannot place before the 2023 text; the Code civil record (FAOLEX, 1959) has no law number or reliable date.
+
+The Code de procédure pénale was built by `td_cpp.py` from the Ministry of Justice 2018 edition (CJAD copy, born-digital): 694 articles, dated 1 October 2017 under its art. 691 (applicable on the first day of the third month after promulgation on 14 July 2017).
