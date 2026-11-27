@@ -87,4 +87,4 @@ The Code de procédure pénale was built by `td_cpp.py` from the Ministry of Jus
 
 ## Légitchad (2026-11-27)
 
-Pages read: 4803; texts taken: 4346; not taken: 240 individual measure; 129 duplicate of; 68 no reliable date: held; 42 error RuntimeError; 7 type circulaire: not a normative text, not taken; 3 type not mapped: 'resolution'; 2 text too short; 2 type autre: not a normative text, not taken.
+Pages read: 4831; texts taken: 4370; not taken: 242 individual measure; 129 duplicate of; 70 no reliable date: held; 38 error RuntimeError; 7 type circulaire: not a normative text, not taken; 3 type not mapped: 'resolution'; 2 text too short; 2 type autre: not a normative text, not taken.
