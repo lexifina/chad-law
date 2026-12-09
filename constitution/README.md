@@ -1,17 +1,17 @@
 # Constitution de la République du Tchad (2023)
 
-Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://presidence.td/wp-content/uploads/2024/06/Constitution.pdf>
+Const. · 2 versions, from 2023-12-29 (latest in force: 2025-10-08) · <https://presidence.td/wp-content/uploads/2024/06/Constitution.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 0 |  |
 | Art. 2 | [art-002.md](art-002.md) | 0 |  |
 | Art. 3 | [art-003.md](art-003.md) | 0 |  |
-| Art. 4 | [art-004.md](art-004.md) | 0 |  |
+| Art. 4 | [art-004.md](art-004.md) | 1 | 2025-10-08 |
 | Art. 5 | [art-005.md](art-005.md) | 0 |  |
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
-| Art. 8 | [art-008.md](art-008.md) | 0 |  |
+| Art. 8 | [art-008.md](art-008.md) | 1 | 2025-10-08 |
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
@@ -70,17 +70,17 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 64 | [art-064.md](art-064.md) | 0 |  |
 | Art. 65 | [art-065.md](art-065.md) | 0 |  |
 | Art. 66 | [art-066.md](art-066.md) | 0 |  |
-| Art. 67 | [art-067.md](art-067.md) | 0 |  |
+| Art. 67 | [art-067.md](art-067.md) | 1 | 2025-10-08 |
 | Art. 68 | [art-068.md](art-068.md) | 0 |  |
 | Art. 69 | [art-069.md](art-069.md) | 0 |  |
 | Art. 70 | [art-070.md](art-070.md) | 0 |  |
 | Art. 71 | [art-071.md](art-071.md) | 0 |  |
 | Art. 72 | [art-072.md](art-072.md) | 0 |  |
 | Art. 73 | [art-073.md](art-073.md) | 0 |  |
-| Art. 74 | [art-074.md](art-074.md) | 0 |  |
+| Art. 74 | [art-074.md](art-074.md) | 1 | 2025-10-08 |
 | Art. 75 | [art-075.md](art-075.md) | 0 |  |
 | Art. 76 | [art-076.md](art-076.md) | 0 |  |
-| Art. 77 | [art-077.md](art-077.md) | 0 |  |
+| Art. 77 | [art-077.md](art-077.md) | 1 | 2025-10-08 |
 | Art. 78 | [art-078.md](art-078.md) | 0 |  |
 | Art. 79 | [art-079.md](art-079.md) | 0 |  |
 | Art. 80 | [art-080.md](art-080.md) | 0 |  |
@@ -90,7 +90,7 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 84 | [art-084.md](art-084.md) | 0 |  |
 | Art. 85 | [art-085.md](art-085.md) | 0 |  |
 | Art. 86 | [art-086.md](art-086.md) | 0 |  |
-| Art. 87 | [art-087.md](art-087.md) | 0 |  |
+| Art. 87 | [art-087.md](art-087.md) | 1 | 2025-10-08 |
 | Art. 88 | [art-088.md](art-088.md) | 0 |  |
 | Art. 89 | [art-089.md](art-089.md) | 0 |  |
 | Art. 90 | [art-090.md](art-090.md) | 0 |  |
@@ -100,9 +100,9 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 94 | [art-094.md](art-094.md) | 0 |  |
 | Art. 95 | [art-095.md](art-095.md) | 0 |  |
 | Art. 96 | [art-096.md](art-096.md) | 0 |  |
-| Art. 97 | [art-097.md](art-097.md) | 0 |  |
+| Art. 97 | [art-097.md](art-097.md) | 1 | 2025-10-08 |
 | Art. 98 | [art-098.md](art-098.md) | 0 |  |
-| Art. 99 | [art-099.md](art-099.md) | 0 |  |
+| Art. 99 | [art-099.md](art-099.md) | 1 | 2025-10-08 |
 | Art. 100 | [art-100.md](art-100.md) | 0 |  |
 | Art. 101 | [art-101.md](art-101.md) | 0 |  |
 | Art. 102 | [art-102.md](art-102.md) | 0 |  |
@@ -116,14 +116,14 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 110 | [art-110.md](art-110.md) | 0 |  |
 | Art. 111 | [art-111.md](art-111.md) | 0 |  |
 | Art. 112 | [art-112.md](art-112.md) | 0 |  |
-| Art. 113 | [art-113.md](art-113.md) | 0 |  |
+| Art. 113 | [art-113.md](art-113.md) | 1 | 2025-10-08 |
 | Art. 114 | [art-114.md](art-114.md) | 0 |  |
 | Art. 115 | [art-115.md](art-115.md) | 0 |  |
 | Art. 116 | [art-116.md](art-116.md) | 0 |  |
 | Art. 117 | [art-117.md](art-117.md) | 0 |  |
 | Art. 118 | [art-118.md](art-118.md) | 0 |  |
-| Art. 119 | [art-119.md](art-119.md) | 0 |  |
-| Art. 120 | [art-120.md](art-120.md) | 0 |  |
+| Art. 119 | [art-119.md](art-119.md) | 1 | 2025-10-08 |
+| Art. 120 | [art-120.md](art-120.md) | 1 | 2025-10-08 |
 | Art. 121 | [art-121.md](art-121.md) | 0 |  |
 | Art. 122 | [art-122.md](art-122.md) | 0 |  |
 | Art. 123 | [art-123.md](art-123.md) | 0 |  |
@@ -162,16 +162,16 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 156 | [art-156.md](art-156.md) | 0 |  |
 | Art. 157 | [art-157.md](art-157.md) | 0 |  |
 | Art. 158 | [art-158.md](art-158.md) | 0 |  |
-| Art. 159 | [art-159.md](art-159.md) | 0 |  |
+| Art. 159 | [art-159.md](art-159.md) | 1 | 2025-10-08 |
 | Art. 160 | [art-160.md](art-160.md) | 0 |  |
-| Art. 161 | [art-161.md](art-161.md) | 0 |  |
+| Art. 161 | [art-161.md](art-161.md) | 1 | 2025-10-08 |
 | Art. 162 | [art-162.md](art-162.md) | 0 |  |
-| Art. 163 | [art-163.md](art-163.md) | 0 |  |
+| Art. 163 | [art-163.md](art-163.md) | 1 | 2025-10-08 |
 | Art. 164 | [art-164.md](art-164.md) | 0 |  |
 | Art. 165 | [art-165.md](art-165.md) | 0 |  |
 | Art. 166 | [art-166.md](art-166.md) | 0 |  |
 | Art. 167 | [art-167.md](art-167.md) | 0 |  |
-| Art. 168 | [art-168.md](art-168.md) | 0 |  |
+| Art. 168 | [art-168.md](art-168.md) | 1 | 2025-10-08 |
 | Art. 169 | [art-169.md](art-169.md) | 0 |  |
 | Art. 170 | [art-170.md](art-170.md) | 0 |  |
 | Art. 171 | [art-171.md](art-171.md) | 0 |  |
@@ -183,15 +183,15 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 177 | [art-177.md](art-177.md) | 0 |  |
 | Art. 178 | [art-178.md](art-178.md) | 0 |  |
 | Art. 179 | [art-179.md](art-179.md) | 0 |  |
-| Art. 180 | [art-180.md](art-180.md) | 0 |  |
+| Art. 180 | [art-180.md](art-180.md) | 1 | 2025-10-08 |
 | Art. 181 | [art-181.md](art-181.md) | 0 |  |
 | Art. 182 | [art-182.md](art-182.md) | 0 |  |
 | Art. 183 | [art-183.md](art-183.md) | 0 |  |
 | Art. 184 | [art-184.md](art-184.md) | 0 |  |
 | Art. 185 | [art-185.md](art-185.md) | 0 |  |
 | Art. 186 | [art-186.md](art-186.md) | 0 |  |
-| Art. 187 | [art-187.md](art-187.md) | 0 |  |
-| Art. 188 | [art-188.md](art-188.md) | 0 |  |
+| Art. 187 | [art-187.md](art-187.md) | 1 | 2025-10-08 |
+| Art. 188 | [art-188.md](art-188.md) | 1 | 2025-10-08 |
 | Art. 189 | [art-189.md](art-189.md) | 0 |  |
 | Art. 190 | [art-190.md](art-190.md) | 0 |  |
 | Art. 191 | [art-191.md](art-191.md) | 0 |  |
@@ -200,7 +200,7 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 194 | [art-194.md](art-194.md) | 0 |  |
 | Art. 195 | [art-195.md](art-195.md) | 0 |  |
 | Art. 196 | [art-196.md](art-196.md) | 0 |  |
-| Art. 197 | [art-197.md](art-197.md) | 0 |  |
+| Art. 197 | abrogé (Loi constitutionnelle n° 001/PC/2025) | 1 | 2025-10-08 |
 | Art. 198 | [art-198.md](art-198.md) | 0 |  |
 | Art. 199 | [art-199.md](art-199.md) | 0 |  |
 | Art. 200 | [art-200.md](art-200.md) | 0 |  |
@@ -221,7 +221,7 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 215 | [art-215.md](art-215.md) | 0 |  |
 | Art. 216 | [art-216.md](art-216.md) | 0 |  |
 | Art. 217 | [art-217.md](art-217.md) | 0 |  |
-| Art. 218 | [art-218.md](art-218.md) | 0 |  |
+| Art. 218 | [art-218.md](art-218.md) | 1 | 2025-10-08 |
 | Art. 219 | [art-219.md](art-219.md) | 0 |  |
 | Art. 220 | [art-220.md](art-220.md) | 0 |  |
 | Art. 221 | [art-221.md](art-221.md) | 0 |  |
@@ -235,11 +235,11 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 229 | [art-229.md](art-229.md) | 0 |  |
 | Art. 230 | [art-230.md](art-230.md) | 0 |  |
 | Art. 231 | [art-231.md](art-231.md) | 0 |  |
-| Art. 232 | [art-232.md](art-232.md) | 0 |  |
-| Art. 233 | [art-233.md](art-233.md) | 0 |  |
-| Art. 234 | [art-234.md](art-234.md) | 0 |  |
-| Art. 235 | [art-235.md](art-235.md) | 0 |  |
-| Art. 236 | [art-236.md](art-236.md) | 0 |  |
+| Art. 232 | [art-232.md](art-232.md) | 1 | 2025-10-08 |
+| Art. 233 | [art-233.md](art-233.md) | 1 | 2025-10-08 |
+| Art. 234 | [art-234.md](art-234.md) | 1 | 2025-10-08 |
+| Art. 235 | [art-235.md](art-235.md) | 1 | 2025-10-08 |
+| Art. 236 | [art-236.md](art-236.md) | 1 | 2025-10-08 |
 | Art. 237 | [art-237.md](art-237.md) | 0 |  |
 | Art. 238 | [art-238.md](art-238.md) | 0 |  |
 | Art. 239 | [art-239.md](art-239.md) | 0 |  |
@@ -286,15 +286,15 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | Art. 280 | [art-280.md](art-280.md) | 0 |  |
 | Art. 281 | [art-281.md](art-281.md) | 0 |  |
 | Art. 282 | [art-282.md](art-282.md) | 0 |  |
-| Art. 283 | [art-283.md](art-283.md) | 0 |  |
-| Art. 284 | [art-284.md](art-284.md) | 0 |  |
-| Art. 285 | [art-285.md](art-285.md) | 0 |  |
-| Art. 286 | [art-286.md](art-286.md) | 0 |  |
+| Art. 283 | [art-283.md](art-283.md) | 1 | 2025-10-08 |
+| Art. 284 | [art-284.md](art-284.md) | 1 | 2025-10-08 |
+| Art. 285 | [art-285.md](art-285.md) | 1 | 2025-10-08 |
+| Art. 286 | abrogé (Loi constitutionnelle n° 001/PC/2025) | 1 | 2025-10-08 |
 | Art. 287 | [art-287.md](art-287.md) | 0 |  |
-| Art. 288 | [art-288.md](art-288.md) | 0 |  |
-| Art. 289 | [art-289.md](art-289.md) | 0 |  |
-| Art. 290 | [art-290.md](art-290.md) | 0 |  |
-| Préambule | [preambule.md](preambule.md) | 0 |  |
+| Art. 288 | abrogé (Loi constitutionnelle n° 001/PC/2025) | 1 | 2025-10-08 |
+| Art. 289 | abrogé (Loi constitutionnelle n° 001/PC/2025) | 1 | 2025-10-08 |
+| Art. 290 | abrogé (Loi constitutionnelle n° 001/PC/2025) | 1 | 2025-10-08 |
+| Préambule | [preambule.md](preambule.md) | 1 | 2025-10-08 |
 | TITRE I | [titre-001.md](titre-001.md) | 0 |  |
 | TITRE II | [titre-002.md](titre-002.md) | 0 |  |
 | TITRE III | [titre-003.md](titre-003.md) | 0 |  |
@@ -310,10 +310,77 @@ Const. · 1 versions, from 2023-12-29 (latest in force: 2023-12-29) · <https://
 | TITRE XIII | [titre-013.md](titre-013.md) | 0 |  |
 | TITRE XIV | [titre-014.md](titre-014.md) | 0 |  |
 | TITRE XV | [titre-015.md](titre-015.md) | 0 |  |
-| TITRE XVI | [titre-016.md](titre-016.md) | 0 |  |
+| TITRE XVI | [titre-016.md](titre-016.md) | 1 | 2025-10-08 |
 | TITRE XVII | [titre-017.md](titre-017.md) | 0 |  |
 | TITRE XVIII | [titre-018.md](titre-018.md) | 0 |  |
 | TITRE XIX | [titre-019.md](titre-019.md) | 0 |  |
 | TITRE XX | [titre-020.md](titre-020.md) | 0 |  |
 | TITRE XXI | [titre-021.md](titre-021.md) | 0 |  |
 | TITRE XXII | [titre-022.md](titre-022.md) | 0 |  |
+
+## Versions
+
+- 2023-12-29: the Constitution as adopted by the referendum of 17 December 2023 and promulgated on 29 December 2023,
+  in the Présidence's edition of June 2024 (<https://presidence.td/wp-content/uploads/2024/06/Constitution.pdf>).
+- 2025-10-08: Loi constitutionnelle n° 001/PC/2025 du 3 octobre 2025 portant révision technique de la Constitution du 29 décembre 2023, adopted by Parliament in congress on 3 October 2025, declared in conformity by
+  décision n° 007/CC/2025 of 7 October 2025, promulgated by décret n° 2558/PR/2025, signed on 8 October 2025
+  (<https://presidence.td/constitution-le-chef-de-letat-promulgue-la-loi-fondamentale/24691/>). In force from its promulgation (art. 2).
+  Official text: Journal officiel de la République du Tchad, 66e année, n° 10, octobre 2025, numéro spécial. The
+  Journal officiel's own site was unreachable; the copy used is the JO pages hosted by droit-et-politique-en-afrique.info:
+  <https://droit-et-politique-en-afrique.info/wp-content/uploads/2026/09/Loi-constitutionnelle-du-03-octobre-2025-portant-revision-technique-de-la-Constitution-du-29-decembre-2023_compressed.pdf>
+  (retrieved 2026-12-09, sha256 `b04d3cd54b7edd92aa5044d14714c34dc003bdbc9f80e72bd6dabfadad48e51b`). The Présidence and the Sénat publish only the 2023 text.
+
+Made by `tools/constitution/append.py`, which checks every new text against the JO pages.
+
+## How the 2025 law maps to these files
+
+The law quotes each article's old and new text and numbers the articles as the official text of 2023 does (and as the
+Conseil constitutionnel's decision does). This edition numbers them the same up to Art. 158, then differently: law Art.
+160-235 are Art. 161-236 here, and law Art. 284-291 are Art. 283-290 here. Each change was placed by the old wording
+the law quotes. Law Art. 196, deleted without its text being quoted, is Art. 197 here (by that offset: members of the
+Government answerable before the ordinary courts outside high treason).
+
+| Law article | Here |
+| ---: | --- |
+| 4 | Art. 4 |
+| 8 | Art. 8 |
+| 67 | Art. 67 |
+| 74 | Art. 74 |
+| 77 | Art. 77 |
+| 87 | Art. 87 |
+| 97 | Art. 97 |
+| 99 | Art. 99 |
+| 113 | Art. 113 |
+| 119 | Art. 119 |
+| 120 | Art. 120 |
+| 159 | Art. 159 |
+| 160 | Art. 161 |
+| 162 | Art. 163 |
+| 167 | Art. 168 |
+| 179 | Art. 180 |
+| 186 | Art. 187 |
+| 187 | Art. 188 |
+| 196 | Art. 197 |
+| 217 | Art. 218 |
+| 231 | Art. 232 |
+| 232 | Art. 233 |
+| 233 | Art. 234 |
+| 234 | Art. 235 |
+| 235 | Art. 236 |
+| 284 | Art. 283 |
+| 285 | Art. 284 |
+| 286 | Art. 285 |
+| 287 | Art. 286 |
+| 289 | Art. 288 |
+| 290 | Art. 289 |
+| 291 | Art. 290 |
+
+- Préambule: "corruption" taken out of the 6th dash of the list "Nous, Peuple tchadien" (with its article and comma),
+  and the two formulations set as its 7th and 9th dashes, as the law says, each ending " ;" like the other dashes.
+- Art. 159 here also holds the Council's composition and "Le Ministre de la justice en est de droit le premier
+  vice-président", which the law's old Art. 159 does not quote: only the quoted sentence is replaced.
+- Art. 283-285 here hold the law's new Art. 284-286. Art. 286 and 288-290 here (law Art. 287, 289-291) are repealed.
+  Art. 287 here (law Art. 288) is not named by the law and stays.
+- Wording as printed in the JO, including "hampe La devise" (Art. 8, no full stop), "pour pouvoir ce poste" (Art. 120)
+  and "trente et-un" (Art. 187). Two transcription marks are corrected: "'près" (Art. 159) and "('Assemblée" (Art. 180).
+  The first letter of each article is a capital, as in the rest of this text.
